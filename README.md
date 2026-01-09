@@ -31,6 +31,8 @@ openpyxl
 pyngrok
 nest-asyncio
 
+
+
 <img width="1348" height="622" alt="image" src="https://github.com/user-attachments/assets/5f5ea919-cc44-4ccf-9f31-ead453d06115" />
 <img width="1100" height="588" alt="image" src="https://github.com/user-attachments/assets/cd6f0956-a53b-4907-bff1-3a93545abd3f" />
 
